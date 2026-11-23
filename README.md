@@ -20,15 +20,6 @@
 ## 📌 Giới thiệu chung
 **MIzition (StudioDANV)** là một studio cộng đồng được thành lập với sứ mệnh tổng hợp, quảng bá và ủng hộ các sản phẩm công nghệ, trò chơi và ứng dụng do người dùng sáng tạo. Đây từng là sân chơi sôi nổi, nơi các lập trình viên trẻ giao lưu, học hỏi và cùng nhau phát triển tư duy logic qua những dòng code.
 
-## 🏛️ Lịch sử & Cột mốc quan trọng
-* **2023**: Studio chính thức được ra mắt trên nền tảng Scratch.
-* **2025**: Đạt mốc `2000` thành viên, **1000** lượt theo dõi và tuyển thêm các Quản trị viên (Curators/Managers) tích cực. Mở rộng tầm ảnh hưởng sang các nền tảng mới như Cocrea.
-* **2026**: Đạt **2000** lượt theo dõi
-
-## 🏆 Các dự án nổi bật (Featured Projects)
-Dưới đây là danh sách các dự án tiêu biểu từng làm nên tên tuổi của studio hoặc nhận được sự yêu thích lớn từ cộng đồng:
-
-Trống
 
 ## 👥 Ban quản trị & Đóng góp (Credits)
 StudioDANV có được hành trình rực rỡ này là nhờ sự cống hiến không ngừng nghỉ của đội ngũ quản trị viên và toàn thể thành viên cộng đồng:
