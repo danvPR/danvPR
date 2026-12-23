@@ -1,34 +1,14 @@
-# Mizition Team
+Mizition Team
 
-<p align="center">
-  <img src="https://static.wikitide.net/studiodanvwiki/a/af/STUDIODANV.svg" alt="StudioDANV Logo" width="200px"/>
-  <img src="https://cdn2.scratch.mit.edu/get_image/gallery/33509364_170x100.png" alt="StudioDANV Thumb" width="200px"/>
-  
-</p>
+Overview
 
-<p align="center">
-  <strong>Nơi hội tụ, kết nối và lan tỏa các dự án sáng tạo của cộng đồng lập trình viên Việt Nam.</strong>
-</p>
+Mizition (StudioDANV) is a community studio dedicated to curating, promoting, and supporting user-created games, apps, and tech projects. It serves as an active space for young coders to connect, learn, and build together.
 
-<p align="center">
-  <img src="https://shields.io" alt="Status"/>
-  <img src="https://shields.io" alt="Platform"/>
-</p>
+Credits
 
----
-
-## 📌 Giới thiệu chung
-**MIzition (StudioDANV)** là một studio cộng đồng được thành lập với sứ mệnh tổng hợp, quảng bá và ủng hộ các sản phẩm công nghệ, trò chơi và ứng dụng do người dùng sáng tạo. Đây từng là sân chơi sôi nổi, nơi các lập trình viên trẻ giao lưu, học hỏi và cùng nhau phát triển tư duy logic qua những dòng code.
-
-
-## 👥 Ban quản trị & Đóng góp (Credits)
-StudioDANV có được hành trình rực rỡ này là nhờ sự cống hiến không ngừng nghỉ của đội ngũ quản trị viên và toàn thể thành viên cộng đồng:
-
-* **Sáng lập viên (Founder)**: `-WeAreVietnam-`
-* **Đội ngũ Quản lý (Managers)**: [Kiểm tra](https://studiodanv.miraheze.org/wiki/Ban_qu%E1%BA%A3n_l%C3%BD)
-* **Biên tập viên (Curators)**: Toàn bộ các bạn trẻ đã tích cực duyệt và đóng góp dự án cho studio.
-
----
-
-## 🗄️ Lưu trữ (Archive)
-Trống.
+• Managers: [View Manager List](https://studiodanv.miraheze.org/wiki/Ban_qu%E1%BA%A3n_l%C3%BD)
+• Platform Operations Team OPT: @appDANV, @BaoHuyNguyen, @ManhViet, @TurboShareTeam, @rainy-day
+• Curators: Community members who actively review and contribute projects.
+<img width="1919" height="364" alt="image" src="https://github.com/user-attachments/assets/dee62cfe-0736-4e5c-a5b0-3ee2ef55b5d2" />
+<img width="1919" height="363" alt="image" src="https://github.com/user-attachments/assets/ecf080b3-189a-413d-a954-b73bee720bbf" />
+<img width="994" height="562" alt="image" src="https://github.com/user-attachments/assets/88cacc6d-59a5-41d8-bb5a-50c9ba27ffce" />
