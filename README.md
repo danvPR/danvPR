@@ -39,7 +39,7 @@
 | <img src="https://github.com/user-attachments/assets/8e74f023-3b00-45c8-990e-4043fa4c1816" alt="Screenshot 2" /> | <img src="https://github.com/user-attachments/assets/7171dd17-fd88-4dd9-8ebd-145d9e1995a4" alt="Screenshot 3" /> |
 | <img src="https://github.com/user-attachments/assets/31e5a004-ee9f-439d-9c85-e6ffbe9a62d0" alt="Screenshot 4" /> | <img src="https://github.com/user-attachments/assets/4cb18be2-d7cc-4c23-8af0-4a85179cfcf4" alt="Screenshot 5" /> |
 
-### Mobile / Portrait Views
+### Meow.
 | View 1 | View 2 |
 | :---: | :---: |
 | <img width="350" src="https://github.com/user-attachments/assets/5022d1eb-d227-46fa-aa5d-c896a274ff5a" alt="Portrait 1" /> | <img width="350" src="https://github.com/user-attachments/assets/92a2d0f6-4056-4abb-adcb-492180255c63" alt="Portrait 2" /> |
