@@ -1,11 +1,9 @@
-Mizition Team
-
-Overview
-
+# Mizition Team
+![Uploading image.png…]()
+## Overview
 Mizition (StudioDANV) is a community studio dedicated to curating, promoting, and supporting user-created games, apps, and tech projects. It serves as an active space for young coders to connect, learn, and build together.
 
-Credits
-
+##Credits
 • Managers: [View Manager List](https://studiodanv.miraheze.org/wiki/Ban_qu%E1%BA%A3n_l%C3%BD)
 • Platform Operations Team OPT: @appDANV, @BaoHuyNguyen, @ManhViet, @TurboShareTeam, @rainy-day
 • Curators: Community members who actively review and contribute projects.
